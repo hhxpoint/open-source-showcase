@@ -230,6 +230,15 @@
 - 所有仓库均附 README、运行环境、启动方式、功能清单与测试/验收说明。
 - 代码以 MIT 为主；第三方主题/素材/课程团队项目遵循原许可，不擅自再分发。
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/open-source-showcase" width="100%"></a>
+
+<sub>10 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## License
 
 本索引页 MIT。各项目许可证以对应仓库为准。
@@ -256,11 +265,4 @@
 
 - 说明：见 `docs/D_DRIVE_ORGANIZATION.md`
 
-<!-- project-chart:start -->
 
-## Project Composition
-
-<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/open-source-showcase" width="100%"></a>
-
-<sub>10 files by type · snapshot 2026-12-02</sub>
-<!-- project-chart:end -->
