@@ -255,3 +255,12 @@
 > `D:\00-Workspace` 统一收纳 Academic / Projects / AI-ML / DevTools / Data / Misc / Tools / Archive / Index；顶层可见文件夹控制在 19 个。
 
 - 说明：见 `docs/D_DRIVE_ORGANIZATION.md`
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/open-source-showcase" width="100%"></a>
+
+<sub>10 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
